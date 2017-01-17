@@ -2,12 +2,6 @@
 *Les données écrites sur le chaque bracelet seront sous la	 forme d'un fichier Json.*
 
 ```json
-Here goes your json object definition
-```
-
-----------
-
-## Exemple  ##
 
     {
       "groups": [
@@ -71,3 +65,8 @@ Here goes your json object definition
         }
       ]
     }
+```
+
+----------
+
+## Exemple  ##
