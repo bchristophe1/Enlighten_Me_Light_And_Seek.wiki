@@ -1,1 +1,2 @@
-Welcome to the Enlighten_Me_Light_And_Seek wiki!
+**Bienvenue sur la documentation technique de l'application de configuration des bracelets Light And Seek**
+
