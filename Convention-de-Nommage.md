@@ -1,6 +1,3 @@
-Convention de Nommage
-===================
-
 > L'ensemble de ce document est fait pour que le code soit uniforme et homogène, on ne demande pas à ce que chaque convention de nommage lié au C++ ou à Qt soit respectées à la lettre mais que le code soit lisible et compréhensible facilement.
 
 L'ensemble du code et des commentaires seront rédigés en **Anglais**.
