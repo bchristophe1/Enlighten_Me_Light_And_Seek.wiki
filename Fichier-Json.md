@@ -1,5 +1,5 @@
 
-*Les données écrites sur le chaque bracelet seront sous la	 forme d'un fichier Json.*
+*Les données écrites sur chaque bracelet seront sous la	 forme d'un fichier Json.*
 
 ## Exemple  ##
 
