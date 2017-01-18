@@ -16,12 +16,15 @@ Déclarer une variable
  - Déclarer chaque variables sur des lignes séparées 
  - Eviter les noms de variables trop court, privilégier les noms de variables qui ont du sens
  - Les noms de variables et fonctionnalités sont nommés de la façon suivante (*SnakeCase*) :
-
-	 - `int nameOfThis;`
+ 
+```cpp
+int nameOfThis;
+``` 
 
 Voici un exemple de déclaration de variable correcte et incorrecte : 
 
-    // Wrong
+```cpp
+     // Wrong
 	 int a, b;
 	 char *c, *d;
 	 
@@ -30,12 +33,15 @@ Voici un exemple de déclaration de variable correcte et incorrecte :
 	 int width;
 	 char *nameOfThis;
 	 char *nameOfThat;
+``` 
+    
 	 
 Accolades
 -------------
 
  - Utilisé des accolades attachées :
 
+```cpp
          // Wrong
 	     if (codec)
 	     {
@@ -48,6 +54,9 @@ Accolades
 	     if (codec) {
 	     } else {
 	     }
+``` 
+
+         
 
 ## Ressources ##
 
