@@ -2,7 +2,7 @@
 
 ## Technologies utilisées  ##
 
-*I - QT - Framework Multi-platorme*
+### *Qt - Framework Multi-platorme*
 ![enter image description here](https://forum.qt.io/logo.png)
 
 > Qt (prononcé officiellement en anglais cute (/kjuːt/) mais couramment prononcé Q.T. (/ˈkjuː.ˈtiː/)2) :
