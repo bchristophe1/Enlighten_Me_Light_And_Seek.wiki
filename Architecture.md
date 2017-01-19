@@ -30,3 +30,15 @@ Utilisateur
 Les utilisateurs ont chacun un bracelet, chaque utilisateur est unique au sein de l'application. Cette classe représente donc les utilisateurs au sein de l'application de configuration : 
 
 ![](https://raw.githubusercontent.com/bchristophe1/Enlighten_Me_Light_And_Seek/master/images/UserClassDiagram.png)
+
+La classe comporte 3 attributs : 
+
+```c++
+unsigned int _ID;
+```
+Chaque utilisateur dispose d'un numéro unique qui permet de l'identifier.
+
+```c++
+unsigned int _groupID;
+```
+Un utilisateur appartient **obligatoirement** à un groupe, cette attributs représente donc le numéro d'identifiant du groupe auxquelle est lié l'utilisateur.
