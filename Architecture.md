@@ -22,5 +22,11 @@ Un nom permettant de nommer le groupe en question.
 ```c++
 QJsonObject serialize();
 ```
-La méthode ```serialize()``` permet de formatter les données du groupe au format Json, pour pouvoir les écrire plus facilement ultérieurement dans un fichier.
+La méthode ```serialize()``` permet de formater les données du groupe au format Json, pour pouvoir les écrire plus facilement ultérieurement dans un fichier.
 
+Utilisateur
+-------
+
+Les utilisateurs ont chacun un bracelet, chaque utilisateur est unique au sein de l'application. Cette classe représente donc les utilisateurs au sein de l'application de configuration : 
+
+![](https://raw.githubusercontent.com/bchristophe1/Enlighten_Me_Light_And_Seek/master/images/UserClassDiagram.png)
