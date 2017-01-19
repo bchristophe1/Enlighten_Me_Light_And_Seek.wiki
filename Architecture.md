@@ -8,4 +8,19 @@ Voici l'architecture de cette classe :
 
 ![diagramme de classe groupe](https://raw.githubusercontent.com/bchristophe1/Enlighten_Me_Light_And_Seek/master/images/GroupClassDiagram.png)
 
+La classe groupe comporte 2 attributs qui sont :
+```c++
+unsigned int _ID;
+```
+Un numéro d'identifiant unique pour chaque groupe.
+
+```c++
+QString _name;
+```
+Un nom permettant de nommer le groupe en question.
+
+```c++
+QJsonObject serialize();
+```
+La méthode ```serialize()``` permet de formatter les données du groupe au format Json, pour pouvoir les écrire plus facilement ultérieurement dans un fichier.
 
