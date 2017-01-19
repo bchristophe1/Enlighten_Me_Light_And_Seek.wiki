@@ -8,5 +8,3 @@
     * 
     * 
 * [Données](fichier-json)
-* []
-    * 
