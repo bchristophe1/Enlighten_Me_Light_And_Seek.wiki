@@ -6,6 +6,6 @@ En effet, chaque bracelet appartient à un utilisateur et aussi à un groupe. Un
 
 Voici l'architecture de cette classe : 
 
-[[images/GroupClassDiagram.png]]
+[[![diagramme de classe groupe](images/GroupClassDiagram.png)]]
 
 
