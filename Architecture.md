@@ -5,6 +5,7 @@ La classe groupe permet de représenter au sein de l'applications les "groupes" 
 En effet, chaque bracelet appartient à un utilisateur et aussi à un groupe. Un groupe est donc un ensemble d'utilisateurs.
 
 Voici l'architecture de cette classe : 
-![](images/GroupClassDiagram.png)
+
+![images/GroupClassDiagram.png]
 
 
