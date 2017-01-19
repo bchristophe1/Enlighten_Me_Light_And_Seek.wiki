@@ -41,4 +41,9 @@ Chaque utilisateur dispose d'un numéro unique qui permet de l'identifier.
 ```c++
 unsigned int _groupID;
 ```
-Un utilisateur appartient **obligatoirement** à un groupe, cette attributs représente donc le numéro d'identifiant du groupe auxquelle est lié l'utilisateur.
+Un utilisateur appartient **obligatoirement** à un groupe, cette attributs représente donc le numéro d'identifiant du groupe auxquelles est lié l'utilisateur.
+
+```c++
+QString _name;
+```
+Cet attribut représente le nom de l'utilisateur.
