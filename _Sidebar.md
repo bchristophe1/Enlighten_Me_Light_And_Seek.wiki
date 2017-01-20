@@ -5,5 +5,5 @@
       * [Utilisateur](Architecture#utilisateur)
     
 * [Convention de Nommage](convention-de-nommage)
-* [Configuration Bluetooth](Architecture#Bluetooth)
+* [Configuration Bluetooth](Bluetooth)
 * [Données](fichier-json)
