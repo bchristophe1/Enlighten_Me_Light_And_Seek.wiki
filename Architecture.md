@@ -47,3 +47,8 @@ Un utilisateur appartient **obligatoirement** à un groupe, cette attributs repr
 QString _name;
 ```
 Cet attribut représente le nom de l'utilisateur.
+
+```c++
+QJsonObject serialize();
+```
+La méthode ```serialize()``` permet de formater les données de l'utilisateur au format Json.
