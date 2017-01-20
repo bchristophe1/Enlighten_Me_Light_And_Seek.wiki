@@ -5,7 +5,4 @@
       * [Utilisateur](Architecture#utilisateur)
     * 
 * [Convention de Nommage](convention-de-nommage)
-    * 
-    * 
-    * 
 * [Données](fichier-json)
