@@ -3,5 +3,6 @@
     * [UML](Architecture#UML)
       * [Groupe](Architecture#groupe)
       * [Utilisateur](Architecture#utilisateur)
+    * [Bluetooth](Architecture#Bluetooh)
 * [Convention de Nommage](convention-de-nommage)
 * [Données](fichier-json)
